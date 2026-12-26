@@ -17,12 +17,12 @@ HUD, журнал денег, плашки ников, анти-АФК, OBS и �
 
 ### На чём пишу
 
-| | |
-|---|---|
-| **Скрипты для игры** | Lua, MoonLoader, mimgui, C |
-| **Программы для Windows** | Rust, egui |
-| **Железо** | ESP32, Arduino |
-| **Сайты и боты** | JavaScript, Python |
+<table>
+<tr><td><b>Скрипты для игры</b></td><td>Lua, MoonLoader, mimgui, C</td></tr>
+<tr><td><b>Программы для Windows</b></td><td>Rust, egui</td></tr>
+<tr><td><b>Железо</b></td><td>ESP32, Arduino</td></tr>
+<tr><td><b>Сайты и боты</b></td><td>JavaScript, Python</td></tr>
+</table>
 
 ### Связь
 
